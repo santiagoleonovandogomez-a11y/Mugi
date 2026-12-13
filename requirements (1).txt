@@ -1,3 +1,4 @@
-discord.py[voice]
+discord.py[voice]>=2.4
+python-dotenv
 PyNaCl
 yt-dlp
