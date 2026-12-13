@@ -19,8 +19,17 @@ import discord
 from discord import app_commands
 from discord.ext import commands, tasks
 from dotenv import load_dotenv
+import discord
+import asyncio
+import yt_dlp
 
+try:
+    import nacl
+    print("[MUSICA] PyNaCl está instalado.")
+except ImportError as e:
+    print(f"[MUSICA] PyNaCl NO está instalado: {e}")
 load_dotenv()
+
 TOKEN = os.getenv("DISCORD_TOKEN")
 GUILD_ID = os.getenv("GUILD_ID")  # opcional: comandos al instante en tu servidor
 OWNER_ID = os.getenv("OWNER_ID")  # opcional: tu ID de usuario para los avisos por DM
